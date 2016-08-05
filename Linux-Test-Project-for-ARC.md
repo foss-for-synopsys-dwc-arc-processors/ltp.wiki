@@ -42,3 +42,10 @@ path-to-linux/scripts/checkpatch.pl *.patch
 sed -i 's/Subject: \[PATCH/Subject: \[LTP\] \[PATCH/g' *.patch
 git send-email --to ltp@lists.linux.it --cc Vineet.Gupta1@synopsys.com --cc Alexey.Brodkin@synopsys.com --cc Anton.Kolesov@synopsys.com *.patch
 ```
+
+Add these lines to `.gitconfig` to enable sending patches using `git`:
+```
+[sendemail]
+        smtpserver = mailhost
+        confirm = auto
+```
