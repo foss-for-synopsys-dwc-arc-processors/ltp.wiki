@@ -15,8 +15,8 @@ Command for building LTP:
 git clone https://github.com/foss-for-synopsys-dwc-arc-processors/ltp.git
 cd ltp
 make autotools
-./configure CC=arc-linux-uclibc-gcc CFLAGS="-Dlinux" --host=arc-linux-uclibc --enable-arc-support --with-open-posix-testsuite --prefix=`readlink -m ../ltp-install`
-make UCLIBC=1 CC=arc-linux-uclibc-gcc
+./configure CFLAGS="-Dlinux -matomic" --host=arc-linux-uclibc --enable-arc-support --with-open-posix-testsuite --prefix=`readlink -m ../ltp-install`
+make UCLIBC=1
 make UCLIBC=1 install
 ```
 
